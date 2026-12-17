@@ -1,6 +1,785 @@
 {
  "v": 1,
+ "featured": [
+  {
+   "host": "dailymotion.com",
+   "about": "Music, news, sport and more"
+  },
+  {
+   "host": "archive.org",
+   "about": "Classic films, cartoons and TV"
+  },
+  {
+   "host": "odysee.com",
+   "about": "Independent creators"
+  },
+  {
+   "host": "cbsnews.com",
+   "about": "US news clips"
+  },
+  {
+   "host": "nbcnews.com",
+   "about": "US news clips"
+  },
+  {
+   "host": "abcnews.go.com",
+   "about": "US news clips"
+  },
+  {
+   "host": "dw.com",
+   "about": "German international news"
+  },
+  {
+   "host": "video.blender.org",
+   "about": "Open movies and 3D tutorials"
+  },
+  {
+   "host": "media.ccc.de",
+   "about": "Tech and society talks"
+  },
+  {
+   "host": "tilvids.com",
+   "about": "Educational videos"
+  },
+  {
+   "host": "framatube.org",
+   "about": "Free-software videos"
+  },
+  {
+   "host": "diode.zone",
+   "about": "Makers, electronics, music"
+  },
+  {
+   "host": "peertube.tv",
+   "about": "Community videos"
+  }
+ ],
  "sites": [
+  {
+   "v": 1,
+   "url": "https://www.dailymotion.com/",
+   "origin": "https://www.dailymotion.com",
+   "name": "Dailymotion",
+   "icon": "https://static.neon-ssr.dailymotion.com/neon-user-ssr/static/favicons/android-icon-192x192.12ce02f3a914dc2f3d6d.png",
+   "kind": "YTDLP",
+   "search": "dailymotion:{query}",
+   "adult": false,
+   "sections": [
+    {
+     "id": "trending",
+     "title": "Trending",
+     "type": "DAILYMOTION_API",
+     "url": "sort=trending"
+    },
+    {
+     "id": "recent",
+     "title": "Latest",
+     "type": "DAILYMOTION_API",
+     "url": "sort=recent"
+    },
+    {
+     "id": "news",
+     "title": "News",
+     "type": "DAILYMOTION_API",
+     "url": "channel=news&sort=recent"
+    },
+    {
+     "id": "sport",
+     "title": "Sport",
+     "type": "DAILYMOTION_API",
+     "url": "channel=sport&sort=recent"
+    },
+    {
+     "id": "music",
+     "title": "Music",
+     "type": "DAILYMOTION_API",
+     "url": "channel=music&sort=recent"
+    },
+    {
+     "id": "fun",
+     "title": "Comedy",
+     "type": "DAILYMOTION_API",
+     "url": "channel=fun&sort=recent"
+    }
+   ],
+   "categories": [
+    {
+     "id": "ch-music",
+     "title": "Music",
+     "type": "DAILYMOTION_API",
+     "url": "channel=music&sort=recent"
+    },
+    {
+     "id": "ch-news",
+     "title": "News",
+     "type": "DAILYMOTION_API",
+     "url": "channel=news&sort=recent"
+    },
+    {
+     "id": "ch-sport",
+     "title": "Sport",
+     "type": "DAILYMOTION_API",
+     "url": "channel=sport&sort=recent"
+    },
+    {
+     "id": "ch-fun",
+     "title": "Comedy",
+     "type": "DAILYMOTION_API",
+     "url": "channel=fun&sort=recent"
+    },
+    {
+     "id": "ch-animals",
+     "title": "Animals",
+     "type": "DAILYMOTION_API",
+     "url": "channel=animals&sort=recent"
+    },
+    {
+     "id": "ch-auto",
+     "title": "Cars",
+     "type": "DAILYMOTION_API",
+     "url": "channel=auto&sort=recent"
+    },
+    {
+     "id": "ch-creation",
+     "title": "Creative",
+     "type": "DAILYMOTION_API",
+     "url": "channel=creation&sort=recent"
+    },
+    {
+     "id": "ch-videogames",
+     "title": "Gaming",
+     "type": "DAILYMOTION_API",
+     "url": "channel=videogames&sort=recent"
+    },
+    {
+     "id": "ch-kids",
+     "title": "Kids",
+     "type": "DAILYMOTION_API",
+     "url": "channel=kids&sort=recent"
+    },
+    {
+     "id": "ch-lifestyle",
+     "title": "Lifestyle",
+     "type": "DAILYMOTION_API",
+     "url": "channel=lifestyle&sort=recent"
+    },
+    {
+     "id": "ch-people",
+     "title": "Celebrities",
+     "type": "DAILYMOTION_API",
+     "url": "channel=people&sort=recent"
+    },
+    {
+     "id": "ch-school",
+     "title": "Education",
+     "type": "DAILYMOTION_API",
+     "url": "channel=school&sort=recent"
+    },
+    {
+     "id": "ch-shortfilms",
+     "title": "Short films",
+     "type": "DAILYMOTION_API",
+     "url": "channel=shortfilms&sort=recent"
+    },
+    {
+     "id": "ch-tech",
+     "title": "Tech",
+     "type": "DAILYMOTION_API",
+     "url": "channel=tech&sort=recent"
+    },
+    {
+     "id": "ch-travel",
+     "title": "Travel",
+     "type": "DAILYMOTION_API",
+     "url": "channel=travel&sort=recent"
+    },
+    {
+     "id": "ch-tv",
+     "title": "TV",
+     "type": "DAILYMOTION_API",
+     "url": "channel=tv&sort=recent"
+    }
+   ]
+  },
+  {
+   "v": 1,
+   "url": "https://odysee.com/",
+   "origin": "https://odysee.com",
+   "name": "Odysee",
+   "icon": "https://odysee.com/public/favicon_128.png",
+   "kind": "YTDLP",
+   "search": "odysee:{query}",
+   "adult": false,
+   "sections": [
+    {
+     "id": "trending",
+     "title": "Trending",
+     "type": "ODYSEE_API",
+     "url": "trending_group,trending_mixed"
+    },
+    {
+     "id": "new",
+     "title": "New",
+     "type": "ODYSEE_API",
+     "url": "release_time"
+    },
+    {
+     "id": "top",
+     "title": "Top",
+     "type": "ODYSEE_API",
+     "url": "effective_amount"
+    }
+   ],
+   "categories": [
+    {
+     "id": "tag-music",
+     "title": "Music",
+     "type": "ODYSEE_API",
+     "url": "trending_group,trending_mixed;tag=music"
+    },
+    {
+     "id": "tag-gaming",
+     "title": "Gaming",
+     "type": "ODYSEE_API",
+     "url": "trending_group,trending_mixed;tag=gaming"
+    },
+    {
+     "id": "tag-comedy",
+     "title": "Comedy",
+     "type": "ODYSEE_API",
+     "url": "trending_group,trending_mixed;tag=comedy"
+    },
+    {
+     "id": "tag-news",
+     "title": "News",
+     "type": "ODYSEE_API",
+     "url": "trending_group,trending_mixed;tag=news"
+    },
+    {
+     "id": "tag-technology",
+     "title": "Technology",
+     "type": "ODYSEE_API",
+     "url": "trending_group,trending_mixed;tag=technology"
+    },
+    {
+     "id": "tag-science",
+     "title": "Science",
+     "type": "ODYSEE_API",
+     "url": "trending_group,trending_mixed;tag=science"
+    },
+    {
+     "id": "tag-education",
+     "title": "Education",
+     "type": "ODYSEE_API",
+     "url": "trending_group,trending_mixed;tag=education"
+    },
+    {
+     "id": "tag-movies",
+     "title": "Movies",
+     "type": "ODYSEE_API",
+     "url": "trending_group,trending_mixed;tag=movies"
+    },
+    {
+     "id": "tag-sports",
+     "title": "Sports",
+     "type": "ODYSEE_API",
+     "url": "trending_group,trending_mixed;tag=sports"
+    },
+    {
+     "id": "tag-art",
+     "title": "Art",
+     "type": "ODYSEE_API",
+     "url": "trending_group,trending_mixed;tag=art"
+    },
+    {
+     "id": "tag-cooking",
+     "title": "Cooking",
+     "type": "ODYSEE_API",
+     "url": "trending_group,trending_mixed;tag=cooking"
+    },
+    {
+     "id": "tag-travel",
+     "title": "Travel",
+     "type": "ODYSEE_API",
+     "url": "trending_group,trending_mixed;tag=travel"
+    },
+    {
+     "id": "tag-documentary",
+     "title": "Documentary",
+     "type": "ODYSEE_API",
+     "url": "trending_group,trending_mixed;tag=documentary"
+    }
+   ]
+  },
+  {
+   "v": 1,
+   "url": "https://archive.org/",
+   "origin": "https://archive.org",
+   "name": "Internet Archive",
+   "icon": "https://archive.org/offshoot_assets/apple-touch-icon.png",
+   "kind": "YTDLP",
+   "search": "archive:{query}",
+   "adult": false,
+   "sections": [
+    {
+     "id": "feature_films",
+     "title": "Feature films",
+     "type": "ARCHIVE_API",
+     "url": "feature_films"
+    },
+    {
+     "id": "classic_cartoons",
+     "title": "Classic cartoons",
+     "type": "ARCHIVE_API",
+     "url": "classic_cartoons"
+    },
+    {
+     "id": "classic_tv",
+     "title": "Classic TV",
+     "type": "ARCHIVE_API",
+     "url": "classic_tv"
+    }
+   ],
+   "categories": [
+    {
+     "id": "col-feature_films",
+     "title": "Feature films",
+     "type": "ARCHIVE_API",
+     "url": "feature_films"
+    },
+    {
+     "id": "col-classic_cartoons",
+     "title": "Classic cartoons",
+     "type": "ARCHIVE_API",
+     "url": "classic_cartoons"
+    },
+    {
+     "id": "col-classic_tv",
+     "title": "Classic TV",
+     "type": "ARCHIVE_API",
+     "url": "classic_tv"
+    },
+    {
+     "id": "col-SciFi_Horror",
+     "title": "Sci-fi & horror",
+     "type": "ARCHIVE_API",
+     "url": "SciFi_Horror"
+    },
+    {
+     "id": "col-Film_Noir",
+     "title": "Film noir",
+     "type": "ARCHIVE_API",
+     "url": "Film_Noir"
+    },
+    {
+     "id": "col-Comedy_Films",
+     "title": "Comedy films",
+     "type": "ARCHIVE_API",
+     "url": "Comedy_Films"
+    },
+    {
+     "id": "col-silent_films",
+     "title": "Silent films",
+     "type": "ARCHIVE_API",
+     "url": "silent_films"
+    },
+    {
+     "id": "col-prelinger",
+     "title": "Prelinger archives",
+     "type": "ARCHIVE_API",
+     "url": "prelinger"
+    },
+    {
+     "id": "col-documentaries",
+     "title": "Documentaries",
+     "type": "ARCHIVE_API",
+     "url": "documentaries"
+    },
+    {
+     "id": "col-short_films",
+     "title": "Short films",
+     "type": "ARCHIVE_API",
+     "url": "short_films"
+    },
+    {
+     "id": "col-animationandcartoons",
+     "title": "Animation",
+     "type": "ARCHIVE_API",
+     "url": "animationandcartoons"
+    },
+    {
+     "id": "col-newsandpublicaffairs",
+     "title": "News & public affairs",
+     "type": "ARCHIVE_API",
+     "url": "newsandpublicaffairs"
+    }
+   ]
+  },
+  {
+   "v": 1,
+   "url": "https://www.ted.com/talks",
+   "origin": "https://www.ted.com",
+   "name": "TED Talks",
+   "icon": "https://www.ted.com/apple-touch-icon.png",
+   "kind": "METADATA",
+   "search": "https://www.ted.com/search?search={query}",
+   "adult": false,
+   "sections": [
+    {
+     "id": "sitemap0",
+     "title": "All talks",
+     "type": "SITEMAP",
+     "url": "https://www.ted.com/sitemaps/videos.xml.gz"
+    }
+   ],
+   "categories": [
+    {
+     "id": "cat0",
+     "title": "Technology",
+     "type": "PAGE_AUTO",
+     "url": "https://www.ted.com/topics/technology"
+    },
+    {
+     "id": "cat1",
+     "title": "Sustainability",
+     "type": "PAGE_AUTO",
+     "url": "https://www.ted.com/topics/sustainability"
+    },
+    {
+     "id": "cat2",
+     "title": "Business",
+     "type": "PAGE_AUTO",
+     "url": "https://www.ted.com/topics/business"
+    },
+    {
+     "id": "cat3",
+     "title": "Health",
+     "type": "PAGE_AUTO",
+     "url": "https://www.ted.com/topics/health"
+    },
+    {
+     "id": "cat4",
+     "title": "Personal Growth",
+     "type": "PAGE_AUTO",
+     "url": "https://www.ted.com/topics/personal+growth"
+    }
+   ]
+  },
+  {
+   "v": 1,
+   "url": "https://www.aljazeera.com/videos",
+   "origin": "https://www.aljazeera.com",
+   "name": "Al Jazeera",
+   "icon": "https://www.aljazeera.com/favicon_aje.ico",
+   "kind": "YTDLP",
+   "search": "https://www.aljazeera.com/?k={query}",
+   "adult": false,
+   "sections": [
+    {
+     "id": "cards",
+     "title": "Latest",
+     "type": "HOME_CARDS",
+     "url": "https://www.aljazeera.com/videos"
+    }
+   ],
+   "categories": [
+    {
+     "id": "cat0",
+     "title": "Explained",
+     "type": "PAGE_AUTO",
+     "url": "https://www.aljazeera.com/tag/explainer/"
+    },
+    {
+     "id": "cat1",
+     "title": "Human Rights",
+     "type": "PAGE_AUTO",
+     "url": "https://www.aljazeera.com/tag/human-rights/"
+    },
+    {
+     "id": "cat2",
+     "title": "Science & Technology",
+     "type": "PAGE_AUTO",
+     "url": "https://www.aljazeera.com/tag/science-and-technology/"
+    }
+   ]
+  },
+  {
+   "v": 1,
+   "url": "https://www.cbsnews.com/video",
+   "origin": "https://www.cbsnews.com",
+   "name": "CBS News",
+   "icon": "https://www.cbsnews.com/favicon.ico",
+   "kind": "METADATA",
+   "search": "https://www.cbsnews.com/?k={query}",
+   "adult": false,
+   "sections": []
+  },
+  {
+   "v": 1,
+   "url": "https://www.nbcnews.com/video",
+   "origin": "https://www.nbcnews.com",
+   "name": "NBC News",
+   "icon": "https://nodeassets.nbcnews.com/cdnassets/projects/ramen/favicon/nbcnews/all-other-sizes-PNG.ico/android-icon-192x192.png",
+   "kind": "METADATA",
+   "search": "https://www.nbcnews.com/search/?q={query}",
+   "adult": false,
+   "sections": []
+  },
+  {
+   "v": 1,
+   "url": "https://abcnews.go.com/Video",
+   "origin": "https://abcnews.go.com",
+   "name": "ABC News",
+   "icon": "https://s.abcnews.com/assets/dtci/images/favicon.ico",
+   "kind": "METADATA",
+   "search": "https://abcnews.go.com/?k={query}",
+   "adult": false,
+   "sections": [
+    {
+     "id": "sitemap0",
+     "title": "Latest",
+     "type": "SITEMAP",
+     "url": "https://abcnews.com/xmlLatestVideos"
+    }
+   ]
+  },
+  {
+   "v": 1,
+   "url": "https://www.dw.com/en/top-stories/s-9097",
+   "origin": "https://www.dw.com",
+   "name": "DW",
+   "icon": "https://www.dw.com/images/icons/favicon-180x180.png",
+   "kind": "METADATA",
+   "search": "https://www.dw.com/search?q={query}",
+   "adult": false,
+   "sections": [
+    {
+     "id": "sitemap0",
+     "title": "Latest",
+     "type": "SITEMAP",
+     "url": "https://www.dw.com/en/video-sitemap.xml"
+    }
+   ]
+  },
+  {
+   "v": 1,
+   "url": "https://media.ccc.de/",
+   "origin": "https://media.ccc.de",
+   "name": "media.ccc.de",
+   "icon": "https://media.ccc.de/favicon-96x96.png",
+   "kind": "METADATA",
+   "search": "https://media.ccc.de/search/?q={query}",
+   "adult": false,
+   "sections": [
+    {
+     "id": "feed0",
+     "title": "Latest",
+     "type": "FEED",
+     "url": "https://media.ccc.de/podcast.xml"
+    }
+   ]
+  },
+  {
+   "v": 1,
+   "url": "https://video.blender.org/",
+   "origin": "https://video.blender.org",
+   "name": "Blender Video",
+   "icon": "https://video.blender.org/client/assets/images/favicon.png",
+   "kind": "PEERTUBE",
+   "adult": false,
+   "sections": [
+    {
+     "id": "recent",
+     "title": "Latest",
+     "type": "PEERTUBE",
+     "url": "-publishedAt"
+    },
+    {
+     "id": "trending",
+     "title": "Trending",
+     "type": "PEERTUBE",
+     "url": "-trending"
+    },
+    {
+     "id": "views",
+     "title": "Most viewed",
+     "type": "PEERTUBE",
+     "url": "-views"
+    },
+    {
+     "id": "likes",
+     "title": "Most liked",
+     "type": "PEERTUBE",
+     "url": "-likes"
+    }
+   ],
+   "categories": [
+    {
+     "id": "ch0",
+     "title": "Blender",
+     "type": "PEERTUBE_CHANNEL",
+     "url": "blender_channel@video.blender.org"
+    },
+    {
+     "id": "ch1",
+     "title": "Blender Open Movies",
+     "type": "PEERTUBE_CHANNEL",
+     "url": "blender_open_movies@video.blender.org"
+    },
+    {
+     "id": "ch2",
+     "title": "Blender Studio",
+     "type": "PEERTUBE_CHANNEL",
+     "url": "blender_studio@video.blender.org"
+    },
+    {
+     "id": "ch3",
+     "title": "Blender Developers",
+     "type": "PEERTUBE_CHANNEL",
+     "url": "blenderdevelopers@video.blender.org"
+    }
+   ]
+  },
+  {
+   "v": 1,
+   "url": "https://framatube.org/",
+   "origin": "https://framatube.org",
+   "name": "Framatube",
+   "icon": "https://framatube.org/client/assets/images/favicon.png",
+   "kind": "PEERTUBE",
+   "adult": false,
+   "sections": [
+    {
+     "id": "recent",
+     "title": "Latest",
+     "type": "PEERTUBE",
+     "url": "-publishedAt"
+    },
+    {
+     "id": "trending",
+     "title": "Trending",
+     "type": "PEERTUBE",
+     "url": "-trending"
+    },
+    {
+     "id": "views",
+     "title": "Most viewed",
+     "type": "PEERTUBE",
+     "url": "-views"
+    },
+    {
+     "id": "likes",
+     "title": "Most liked",
+     "type": "PEERTUBE",
+     "url": "-likes"
+    }
+   ]
+  },
+  {
+   "v": 1,
+   "url": "https://tilvids.com/",
+   "origin": "https://tilvids.com",
+   "name": "TILvids",
+   "icon": "https://tilvids.com/client/assets/images/favicon.png",
+   "kind": "PEERTUBE",
+   "adult": false,
+   "sections": [
+    {
+     "id": "recent",
+     "title": "Latest",
+     "type": "PEERTUBE",
+     "url": "-publishedAt"
+    },
+    {
+     "id": "trending",
+     "title": "Trending",
+     "type": "PEERTUBE",
+     "url": "-trending"
+    },
+    {
+     "id": "views",
+     "title": "Most viewed",
+     "type": "PEERTUBE",
+     "url": "-views"
+    },
+    {
+     "id": "likes",
+     "title": "Most liked",
+     "type": "PEERTUBE",
+     "url": "-likes"
+    }
+   ]
+  },
+  {
+   "v": 1,
+   "url": "https://diode.zone/",
+   "origin": "https://diode.zone",
+   "name": "Diode Zone",
+   "icon": "https://diode.zone/client/assets/images/favicon.png",
+   "kind": "PEERTUBE",
+   "adult": false,
+   "sections": [
+    {
+     "id": "recent",
+     "title": "Latest",
+     "type": "PEERTUBE",
+     "url": "-publishedAt"
+    },
+    {
+     "id": "trending",
+     "title": "Trending",
+     "type": "PEERTUBE",
+     "url": "-trending"
+    },
+    {
+     "id": "views",
+     "title": "Most viewed",
+     "type": "PEERTUBE",
+     "url": "-views"
+    },
+    {
+     "id": "likes",
+     "title": "Most liked",
+     "type": "PEERTUBE",
+     "url": "-likes"
+    }
+   ]
+  },
+  {
+   "v": 1,
+   "url": "https://peertube.tv/",
+   "origin": "https://peertube.tv",
+   "name": "PeerTube.TV",
+   "icon": "https://peertube.tv/client/assets/images/favicon.png",
+   "kind": "PEERTUBE",
+   "adult": false,
+   "sections": [
+    {
+     "id": "recent",
+     "title": "Latest",
+     "type": "PEERTUBE",
+     "url": "-publishedAt"
+    },
+    {
+     "id": "trending",
+     "title": "Trending",
+     "type": "PEERTUBE",
+     "url": "-trending"
+    },
+    {
+     "id": "views",
+     "title": "Most viewed",
+     "type": "PEERTUBE",
+     "url": "-views"
+    },
+    {
+     "id": "likes",
+     "title": "Most liked",
+     "type": "PEERTUBE",
+     "url": "-likes"
+    }
+   ]
+  },
   {
    "v": 1,
    "url": "https://www.pornhub.com/",
