@@ -1,0 +1,77 @@
+{
+ "v": 1,
+ "sites": [
+  {
+   "v": 1,
+   "url": "https://www.pornhub.com/",
+   "origin": "https://www.pornhub.com",
+   "name": "Pornhub",
+   "icon": "https://ei.phncdn.com/www-static/favicon.ico",
+   "kind": "YTDLP",
+   "search": "https://www.pornhub.com/video/search?search={query}",
+   "adult": true,
+   "sections": [
+    {
+     "id": "cards",
+     "title": "Latest",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/"
+    }
+   ]
+  },
+  {
+   "v": 1,
+   "url": "https://www.xvideos.com/",
+   "origin": "https://www.xvideos.com",
+   "name": "XVideos",
+   "icon": "https://assets-o7.xvideos-cdn.com/v3/img/skins/default/logo/xv.white.180.png",
+   "kind": "YTDLP",
+   "search": "https://www.xvideos.com/?k={query}",
+   "adult": true,
+   "sections": [
+    {
+     "id": "cards",
+     "title": "Latest",
+     "type": "HOME_CARDS",
+     "url": "https://www.xvideos.com/"
+    },
+    {
+     "id": "cat0",
+     "title": "Amateur",
+     "type": "HOME_CARDS",
+     "url": "https://www.xvideos.com/c/Amateur-65"
+    },
+    {
+     "id": "cat1",
+     "title": "Anal",
+     "type": "HOME_CARDS",
+     "url": "https://www.xvideos.com/c/Anal-12"
+    },
+    {
+     "id": "cat2",
+     "title": "Arab",
+     "type": "HOME_CARDS",
+     "url": "https://www.xvideos.com/c/Arab-159"
+    },
+    {
+     "id": "cat3",
+     "title": "Asian",
+     "type": "HOME_CARDS",
+     "url": "https://www.xvideos.com/c/Asian_Woman-32"
+    },
+    {
+     "id": "cat4",
+     "title": "ASMR",
+     "type": "HOME_CARDS",
+     "url": "https://www.xvideos.com/c/ASMR-229"
+    },
+    {
+     "id": "cat5",
+     "title": "Ass",
+     "type": "HOME_CARDS",
+     "url": "https://www.xvideos.com/c/Ass-14"
+    }
+   ]
+  }
+ ]
+}
