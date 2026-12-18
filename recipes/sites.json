@@ -792,9 +792,227 @@
    "sections": [
     {
      "id": "cards",
-     "title": "Latest",
+     "title": "Popular",
      "type": "HOME_CARDS",
      "url": "https://www.pornhub.com/"
+    },
+    {
+     "id": "newest",
+     "title": "Newest",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?o=cm"
+    },
+    {
+     "id": "mostviewed",
+     "title": "Most viewed",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?o=mv"
+    },
+    {
+     "id": "toprated",
+     "title": "Top rated",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?o=tr"
+    },
+    {
+     "id": "hottest",
+     "title": "Hottest",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?o=ht"
+    }
+   ],
+   "categories": [
+    {
+     "id": "cat-amateur",
+     "title": "Amateur",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=3"
+    },
+    {
+     "id": "cat-asian",
+     "title": "Asian",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=1"
+    },
+    {
+     "id": "cat-babe",
+     "title": "Babe",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/categories/babe"
+    },
+    {
+     "id": "cat-big-ass",
+     "title": "Big Ass",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=4"
+    },
+    {
+     "id": "cat-big-tits",
+     "title": "Big Tits",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=8"
+    },
+    {
+     "id": "cat-blonde",
+     "title": "Blonde",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=9"
+    },
+    {
+     "id": "cat-blowjob",
+     "title": "Blowjob",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=13"
+    },
+    {
+     "id": "cat-brunette",
+     "title": "Brunette",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=11"
+    },
+    {
+     "id": "cat-ebony",
+     "title": "Ebony",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=17"
+    },
+    {
+     "id": "cat-japanese",
+     "title": "Japanese",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=111"
+    },
+    {
+     "id": "cat-lesbian",
+     "title": "Lesbian",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=27"
+    },
+    {
+     "id": "cat-milf",
+     "title": "MILF",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=29"
+    },
+    {
+     "id": "cat-mature",
+     "title": "Mature",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=28"
+    },
+    {
+     "id": "cat-anal",
+     "title": "Anal",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=35"
+    },
+    {
+     "id": "cat-threesome",
+     "title": "Threesome",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=65"
+    },
+    {
+     "id": "cat-public",
+     "title": "Public",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=24"
+    },
+    {
+     "id": "cat-hentai",
+     "title": "Hentai",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/categories/hentai"
+    },
+    {
+     "id": "cat-cartoon",
+     "title": "Cartoon",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=86"
+    },
+    {
+     "id": "cat-cosplay",
+     "title": "Cosplay",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=241"
+    },
+    {
+     "id": "cat-compilation",
+     "title": "Compilation",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=57"
+    },
+    {
+     "id": "cat-masturbation",
+     "title": "Masturbation",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=22"
+    },
+    {
+     "id": "cat-solo-female",
+     "title": "Solo Female",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=492"
+    },
+    {
+     "id": "cat-squirt",
+     "title": "Squirt",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=69"
+    },
+    {
+     "id": "cat-creampie",
+     "title": "Creampie",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=15"
+    },
+    {
+     "id": "cat-pornstar",
+     "title": "Pornstar",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/categories/pornstar"
+    },
+    {
+     "id": "cat-verified-models",
+     "title": "Verified Models",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=139"
+    },
+    {
+     "id": "cat-arab",
+     "title": "Arab",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=98"
+    },
+    {
+     "id": "cat-russian",
+     "title": "Russian",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=99"
+    },
+    {
+     "id": "cat-british",
+     "title": "British",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=96"
+    },
+    {
+     "id": "cat-brazilian",
+     "title": "Brazilian",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=102"
+    },
+    {
+     "id": "cat-60fps",
+     "title": "60FPS",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=105"
+    },
+    {
+     "id": "cat-behind-the-scenes",
+     "title": "Behind The Scenes",
+     "type": "HOME_CARDS",
+     "url": "https://www.pornhub.com/video?c=141"
     }
    ]
   },
