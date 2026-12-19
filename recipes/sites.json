@@ -14,6 +14,10 @@
    "about": "Independent creators"
   },
   {
+   "host": "arte.tv",
+   "about": "European culture and documentaries"
+  },
+  {
    "host": "cbsnews.com",
    "about": "US news clips"
   },
@@ -116,6 +120,14 @@
   {
    "host": "youporn.com",
    "about": "Popular tube site"
+  },
+  {
+   "host": "chaturbate.com",
+   "about": "Live cams, open public rooms"
+  },
+  {
+   "host": "cam4.com",
+   "about": "Live cams, open public rooms"
   }
  ],
  "sites": [
@@ -3401,7 +3413,8 @@
      "type": "FEED",
      "url": "https://www.eso.org/public/videos/feed/"
     }
-   ]
+   ],
+   "search": "https://www.eso.org/public/videos/?search={query}"
   },
   {
    "v": 1,
@@ -3506,6 +3519,298 @@
      "url": "en|genre=Children's film"
     }
    ]
+  },
+  {
+   "v": 1,
+   "url": "https://www.arte.tv/en/",
+   "origin": "https://www.arte.tv",
+   "name": "ARTE",
+   "icon": "https://static-cdn.arte.tv/guide/favicons/apple-touch-icon.png",
+   "kind": "YTDLP",
+   "search": "arte:en",
+   "adult": false,
+   "sections": [
+    {
+     "id": "home",
+     "title": "Featured",
+     "type": "ARTE_API",
+     "url": "en:HOME"
+    },
+    {
+     "id": "cin",
+     "title": "Cinema",
+     "type": "ARTE_API",
+     "url": "en:CIN"
+    },
+    {
+     "id": "dor",
+     "title": "Documentaries",
+     "type": "ARTE_API",
+     "url": "en:DOR"
+    }
+   ],
+   "categories": [
+    {
+     "id": "cin",
+     "title": "Cinema",
+     "type": "ARTE_API",
+     "url": "en:CIN"
+    },
+    {
+     "id": "dor",
+     "title": "Documentaries",
+     "type": "ARTE_API",
+     "url": "en:DOR"
+    },
+    {
+     "id": "ser",
+     "title": "Series",
+     "type": "ARTE_API",
+     "url": "en:SER"
+    },
+    {
+     "id": "his",
+     "title": "History",
+     "type": "ARTE_API",
+     "url": "en:HIS"
+    },
+    {
+     "id": "sci",
+     "title": "Science",
+     "type": "ARTE_API",
+     "url": "en:SCI"
+    },
+    {
+     "id": "dec",
+     "title": "Discovery",
+     "type": "ARTE_API",
+     "url": "en:DEC"
+    },
+    {
+     "id": "cpo",
+     "title": "Culture",
+     "type": "ARTE_API",
+     "url": "en:CPO"
+    },
+    {
+     "id": "act",
+     "title": "News",
+     "type": "ARTE_API",
+     "url": "en:ACT"
+    },
+    {
+     "id": "emi",
+     "title": "Shows",
+     "type": "ARTE_API",
+     "url": "en:EMI"
+    }
+   ]
+  },
+  {
+   "v": 1,
+   "url": "https://chaturbate.com/",
+   "origin": "https://chaturbate.com",
+   "name": "Chaturbate",
+   "icon": "https://chaturbate.com/favicon.ico",
+   "kind": "METADATA",
+   "search": "cam:chaturbate",
+   "adult": true,
+   "sections": [
+    {
+     "id": "top",
+     "title": "Live now",
+     "type": "CAM_API",
+     "url": "chaturbate|"
+    },
+    {
+     "id": "f",
+     "title": "Women",
+     "type": "CAM_API",
+     "url": "chaturbate|genders=f"
+    },
+    {
+     "id": "c",
+     "title": "Couples",
+     "type": "CAM_API",
+     "url": "chaturbate|genders=c"
+    },
+    {
+     "id": "m",
+     "title": "Men",
+     "type": "CAM_API",
+     "url": "chaturbate|genders=m"
+    },
+    {
+     "id": "t",
+     "title": "Trans",
+     "type": "CAM_API",
+     "url": "chaturbate|genders=t"
+    }
+   ],
+   "categories": [
+    {
+     "id": "tag-asian",
+     "title": "Asian",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=asian"
+    },
+    {
+     "id": "tag-latina",
+     "title": "Latina",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=latina"
+    },
+    {
+     "id": "tag-ebony",
+     "title": "Ebony",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=ebony"
+    },
+    {
+     "id": "tag-milf",
+     "title": "MILF",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=milf"
+    },
+    {
+     "id": "tag-mature",
+     "title": "Mature",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=mature"
+    },
+    {
+     "id": "tag-bigboobs",
+     "title": "Big boobs",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=bigboobs"
+    },
+    {
+     "id": "tag-curvy",
+     "title": "Curvy",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=curvy"
+    },
+    {
+     "id": "tag-bbw",
+     "title": "BBW",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=bbw"
+    },
+    {
+     "id": "tag-hairy",
+     "title": "Hairy",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=hairy"
+    },
+    {
+     "id": "tag-natural",
+     "title": "Natural",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=natural"
+    },
+    {
+     "id": "tag-lovense",
+     "title": "Lovense",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=lovense"
+    },
+    {
+     "id": "tag-squirt",
+     "title": "Squirt",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=squirt"
+    },
+    {
+     "id": "tag-anal",
+     "title": "Anal",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=anal"
+    },
+    {
+     "id": "tag-feet",
+     "title": "Feet",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=feet"
+    },
+    {
+     "id": "tag-smoke",
+     "title": "Smoking",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=smoke"
+    },
+    {
+     "id": "tag-lesbian",
+     "title": "Lesbian",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=lesbian"
+    },
+    {
+     "id": "tag-bigass",
+     "title": "Big ass",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=bigass"
+    },
+    {
+     "id": "tag-tattoo",
+     "title": "Tattoos",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=tattoo"
+    },
+    {
+     "id": "tag-redhead",
+     "title": "Redhead",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=redhead"
+    },
+    {
+     "id": "tag-blonde",
+     "title": "Blonde",
+     "type": "CAM_API",
+     "url": "chaturbate|hashtags=blonde"
+    }
+   ]
+  },
+  {
+   "v": 1,
+   "url": "https://www.cam4.com/",
+   "origin": "https://www.cam4.com",
+   "name": "Cam4",
+   "icon": "https://www.cam4.com/favicon.ico",
+   "kind": "METADATA",
+   "adult": true,
+   "sections": [
+    {
+     "id": "all",
+     "title": "Live now",
+     "type": "CAM_API",
+     "url": "cam4|"
+    },
+    {
+     "id": "female",
+     "title": "Women",
+     "type": "CAM_API",
+     "url": "cam4|gender=female"
+    },
+    {
+     "id": "couples",
+     "title": "Couples",
+     "type": "CAM_API",
+     "url": "cam4|broadcastType=male_female_group"
+    },
+    {
+     "id": "male",
+     "title": "Men",
+     "type": "CAM_API",
+     "url": "cam4|gender=male"
+    },
+    {
+     "id": "trans",
+     "title": "Trans",
+     "type": "CAM_API",
+     "url": "cam4|gender=shemale"
+    }
+   ],
+   "categories": []
   }
  ]
 }
